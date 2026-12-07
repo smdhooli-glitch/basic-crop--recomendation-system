@@ -1,2 +1,3 @@
 this is my community project initial setup
 this is my second setup on community project
+adding registration feature
